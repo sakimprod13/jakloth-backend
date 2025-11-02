@@ -1,0 +1,663 @@
+ERROR - 2025-10-29 16:05:23 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 /www/wwwroot/admin.jakloth.local/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /www/wwwroot/admin.jakloth.local/system/Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 /www/wwwroot/admin.jakloth.local/system/BaseModel.php(715): CodeIgniter\Model->doFirst()
+#6 /www/wwwroot/admin.jakloth.local/app/Controllers/Dashboard.php(16): CodeIgniter\BaseModel->first()
+#7 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(933): App\Controllers\Dashboard->index()
+#8 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#9 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#10 /www/wwwroot/admin.jakloth.local/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 /www/wwwroot/admin.jakloth.local/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /www/wwwroot/admin.jakloth.local/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php:246
+Stack trace:
+#0 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 /www/wwwroot/admin.jakloth.local/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#3 /www/wwwroot/admin.jakloth.local/system/Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#4 /www/wwwroot/admin.jakloth.local/system/BaseModel.php(715): CodeIgniter\Model->doFirst()
+#5 /www/wwwroot/admin.jakloth.local/app/Controllers/Dashboard.php(16): CodeIgniter\BaseModel->first()
+#6 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(933): App\Controllers\Dashboard->index()
+#7 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#8 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#9 /www/wwwroot/admin.jakloth.local/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 /www/wwwroot/admin.jakloth.local/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 /www/wwwroot/admin.jakloth.local/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2025-10-29 16:05:23 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: NO)
+[Method: GET, Route: /]
+in SYSTEMPATH/Database/BaseConnection.php on line 465.
+ 1 SYSTEMPATH/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH/Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH/BaseModel.php(715): CodeIgniter\Model->doFirst()
+ 5 APPPATH/Controllers/Dashboard.php(16): CodeIgniter\BaseModel->first()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Dashboard->index()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2025-10-29 16:05:37 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 /www/wwwroot/admin.jakloth.local/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /www/wwwroot/admin.jakloth.local/system/Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 /www/wwwroot/admin.jakloth.local/system/BaseModel.php(715): CodeIgniter\Model->doFirst()
+#6 /www/wwwroot/admin.jakloth.local/app/Controllers/Api/Team.php(17): CodeIgniter\BaseModel->first()
+#7 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(933): App\Controllers\Api\Team->index()
+#8 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#9 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#10 /www/wwwroot/admin.jakloth.local/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 /www/wwwroot/admin.jakloth.local/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /www/wwwroot/admin.jakloth.local/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php:246
+Stack trace:
+#0 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 /www/wwwroot/admin.jakloth.local/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#3 /www/wwwroot/admin.jakloth.local/system/Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#4 /www/wwwroot/admin.jakloth.local/system/BaseModel.php(715): CodeIgniter\Model->doFirst()
+#5 /www/wwwroot/admin.jakloth.local/app/Controllers/Api/Team.php(17): CodeIgniter\BaseModel->first()
+#6 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(933): App\Controllers\Api\Team->index()
+#7 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#8 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#9 /www/wwwroot/admin.jakloth.local/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 /www/wwwroot/admin.jakloth.local/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 /www/wwwroot/admin.jakloth.local/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2025-10-29 16:05:37 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: NO)
+[Method: GET, Route: api/team]
+in SYSTEMPATH/Database/BaseConnection.php on line 465.
+ 1 SYSTEMPATH/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH/Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH/BaseModel.php(715): CodeIgniter\Model->doFirst()
+ 5 APPPATH/Controllers/Api/Team.php(17): CodeIgniter\BaseModel->first()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Api\Team->index()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2025-10-29 16:05:37 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 /www/wwwroot/admin.jakloth.local/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /www/wwwroot/admin.jakloth.local/system/Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 /www/wwwroot/admin.jakloth.local/system/BaseModel.php(715): CodeIgniter\Model->doFirst()
+#6 /www/wwwroot/admin.jakloth.local/app/Controllers/Api/Hero.php(15): CodeIgniter\BaseModel->first()
+#7 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(933): App\Controllers\Api\Hero->index()
+#8 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#9 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#10 /www/wwwroot/admin.jakloth.local/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 /www/wwwroot/admin.jakloth.local/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /www/wwwroot/admin.jakloth.local/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php:246
+Stack trace:
+#0 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 /www/wwwroot/admin.jakloth.local/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#3 /www/wwwroot/admin.jakloth.local/system/Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#4 /www/wwwroot/admin.jakloth.local/system/BaseModel.php(715): CodeIgniter\Model->doFirst()
+#5 /www/wwwroot/admin.jakloth.local/app/Controllers/Api/Hero.php(15): CodeIgniter\BaseModel->first()
+#6 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(933): App\Controllers\Api\Hero->index()
+#7 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#8 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#9 /www/wwwroot/admin.jakloth.local/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 /www/wwwroot/admin.jakloth.local/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 /www/wwwroot/admin.jakloth.local/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2025-10-29 16:05:37 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: NO)
+[Method: GET, Route: api/hero]
+in SYSTEMPATH/Database/BaseConnection.php on line 465.
+ 1 SYSTEMPATH/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH/Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH/BaseModel.php(715): CodeIgniter\Model->doFirst()
+ 5 APPPATH/Controllers/Api/Hero.php(15): CodeIgniter\BaseModel->first()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Api\Hero->index()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2025-10-29 16:05:37 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 /www/wwwroot/admin.jakloth.local/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /www/wwwroot/admin.jakloth.local/system/Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 /www/wwwroot/admin.jakloth.local/system/BaseModel.php(715): CodeIgniter\Model->doFirst()
+#6 /www/wwwroot/admin.jakloth.local/app/Controllers/Api/Video.php(15): CodeIgniter\BaseModel->first()
+#7 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(933): App\Controllers\Api\Video->index()
+#8 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#9 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#10 /www/wwwroot/admin.jakloth.local/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 /www/wwwroot/admin.jakloth.local/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /www/wwwroot/admin.jakloth.local/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php:246
+Stack trace:
+#0 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 /www/wwwroot/admin.jakloth.local/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#3 /www/wwwroot/admin.jakloth.local/system/Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#4 /www/wwwroot/admin.jakloth.local/system/BaseModel.php(715): CodeIgniter\Model->doFirst()
+#5 /www/wwwroot/admin.jakloth.local/app/Controllers/Api/Video.php(15): CodeIgniter\BaseModel->first()
+#6 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(933): App\Controllers\Api\Video->index()
+#7 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#8 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#9 /www/wwwroot/admin.jakloth.local/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 /www/wwwroot/admin.jakloth.local/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 /www/wwwroot/admin.jakloth.local/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2025-10-29 16:05:37 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: NO)
+[Method: GET, Route: api/video]
+in SYSTEMPATH/Database/BaseConnection.php on line 465.
+ 1 SYSTEMPATH/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH/Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH/BaseModel.php(715): CodeIgniter\Model->doFirst()
+ 5 APPPATH/Controllers/Api/Video.php(15): CodeIgniter\BaseModel->first()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Api\Video->index()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2025-10-29 16:05:37 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 /www/wwwroot/admin.jakloth.local/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /www/wwwroot/admin.jakloth.local/system/Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 /www/wwwroot/admin.jakloth.local/system/BaseModel.php(677): CodeIgniter\Model->doFindAll()
+#6 /www/wwwroot/admin.jakloth.local/app/Controllers/Api/Event.php(17): CodeIgniter\BaseModel->findAll()
+#7 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(933): App\Controllers\Api\Event->index()
+#8 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#9 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#10 /www/wwwroot/admin.jakloth.local/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 /www/wwwroot/admin.jakloth.local/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /www/wwwroot/admin.jakloth.local/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php:246
+Stack trace:
+#0 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 /www/wwwroot/admin.jakloth.local/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#3 /www/wwwroot/admin.jakloth.local/system/Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 /www/wwwroot/admin.jakloth.local/system/BaseModel.php(677): CodeIgniter\Model->doFindAll()
+#5 /www/wwwroot/admin.jakloth.local/app/Controllers/Api/Event.php(17): CodeIgniter\BaseModel->findAll()
+#6 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(933): App\Controllers\Api\Event->index()
+#7 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#8 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#9 /www/wwwroot/admin.jakloth.local/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 /www/wwwroot/admin.jakloth.local/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 /www/wwwroot/admin.jakloth.local/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2025-10-29 16:05:37 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: NO)
+[Method: GET, Route: api/event]
+in SYSTEMPATH/Database/BaseConnection.php on line 465.
+ 1 SYSTEMPATH/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH/Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH/BaseModel.php(677): CodeIgniter\Model->doFindAll()
+ 5 APPPATH/Controllers/Api/Event.php(17): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Api\Event->index()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2025-10-29 16:05:37 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 /www/wwwroot/admin.jakloth.local/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /www/wwwroot/admin.jakloth.local/system/Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 /www/wwwroot/admin.jakloth.local/system/BaseModel.php(677): CodeIgniter\Model->doFindAll()
+#6 /www/wwwroot/admin.jakloth.local/app/Controllers/Api/Marquee.php(15): CodeIgniter\BaseModel->findAll()
+#7 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(933): App\Controllers\Api\Marquee->index()
+#8 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#9 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#10 /www/wwwroot/admin.jakloth.local/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 /www/wwwroot/admin.jakloth.local/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /www/wwwroot/admin.jakloth.local/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php:246
+Stack trace:
+#0 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 /www/wwwroot/admin.jakloth.local/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#3 /www/wwwroot/admin.jakloth.local/system/Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 /www/wwwroot/admin.jakloth.local/system/BaseModel.php(677): CodeIgniter\Model->doFindAll()
+#5 /www/wwwroot/admin.jakloth.local/app/Controllers/Api/Marquee.php(15): CodeIgniter\BaseModel->findAll()
+#6 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(933): App\Controllers\Api\Marquee->index()
+#7 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#8 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#9 /www/wwwroot/admin.jakloth.local/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 /www/wwwroot/admin.jakloth.local/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 /www/wwwroot/admin.jakloth.local/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2025-10-29 16:05:37 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: NO)
+[Method: GET, Route: api/marquee]
+in SYSTEMPATH/Database/BaseConnection.php on line 465.
+ 1 SYSTEMPATH/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH/Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH/BaseModel.php(677): CodeIgniter\Model->doFindAll()
+ 5 APPPATH/Controllers/Api/Marquee.php(15): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Api\Marquee->index()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2025-10-29 16:05:37 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 /www/wwwroot/admin.jakloth.local/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /www/wwwroot/admin.jakloth.local/system/Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 /www/wwwroot/admin.jakloth.local/system/BaseModel.php(677): CodeIgniter\Model->doFindAll()
+#6 /www/wwwroot/admin.jakloth.local/app/Controllers/Api/Brand.php(17): CodeIgniter\BaseModel->findAll()
+#7 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(933): App\Controllers\Api\Brand->index()
+#8 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#9 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#10 /www/wwwroot/admin.jakloth.local/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 /www/wwwroot/admin.jakloth.local/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /www/wwwroot/admin.jakloth.local/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php:246
+Stack trace:
+#0 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 /www/wwwroot/admin.jakloth.local/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#3 /www/wwwroot/admin.jakloth.local/system/Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 /www/wwwroot/admin.jakloth.local/system/BaseModel.php(677): CodeIgniter\Model->doFindAll()
+#5 /www/wwwroot/admin.jakloth.local/app/Controllers/Api/Brand.php(17): CodeIgniter\BaseModel->findAll()
+#6 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(933): App\Controllers\Api\Brand->index()
+#7 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#8 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#9 /www/wwwroot/admin.jakloth.local/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 /www/wwwroot/admin.jakloth.local/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 /www/wwwroot/admin.jakloth.local/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2025-10-29 16:05:37 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: NO)
+[Method: GET, Route: api/brand]
+in SYSTEMPATH/Database/BaseConnection.php on line 465.
+ 1 SYSTEMPATH/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH/Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH/BaseModel.php(677): CodeIgniter\Model->doFindAll()
+ 5 APPPATH/Controllers/Api/Brand.php(17): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Api\Brand->index()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2025-10-29 16:05:37 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 /www/wwwroot/admin.jakloth.local/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /www/wwwroot/admin.jakloth.local/system/Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 /www/wwwroot/admin.jakloth.local/system/BaseModel.php(715): CodeIgniter\Model->doFirst()
+#6 /www/wwwroot/admin.jakloth.local/app/Controllers/Api/Ticket.php(17): CodeIgniter\BaseModel->first()
+#7 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(933): App\Controllers\Api\Ticket->index()
+#8 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#9 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#10 /www/wwwroot/admin.jakloth.local/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 /www/wwwroot/admin.jakloth.local/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /www/wwwroot/admin.jakloth.local/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php:246
+Stack trace:
+#0 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 /www/wwwroot/admin.jakloth.local/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#3 /www/wwwroot/admin.jakloth.local/system/Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#4 /www/wwwroot/admin.jakloth.local/system/BaseModel.php(715): CodeIgniter\Model->doFirst()
+#5 /www/wwwroot/admin.jakloth.local/app/Controllers/Api/Ticket.php(17): CodeIgniter\BaseModel->first()
+#6 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(933): App\Controllers\Api\Ticket->index()
+#7 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#8 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#9 /www/wwwroot/admin.jakloth.local/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 /www/wwwroot/admin.jakloth.local/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 /www/wwwroot/admin.jakloth.local/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2025-10-29 16:05:37 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: NO)
+[Method: GET, Route: api/ticket]
+in SYSTEMPATH/Database/BaseConnection.php on line 465.
+ 1 SYSTEMPATH/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH/Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH/BaseModel.php(715): CodeIgniter\Model->doFirst()
+ 5 APPPATH/Controllers/Api/Ticket.php(17): CodeIgniter\BaseModel->first()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Api\Ticket->index()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2025-10-29 16:05:37 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 /www/wwwroot/admin.jakloth.local/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /www/wwwroot/admin.jakloth.local/system/Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 /www/wwwroot/admin.jakloth.local/system/BaseModel.php(677): CodeIgniter\Model->doFindAll()
+#6 /www/wwwroot/admin.jakloth.local/app/Controllers/Api/Gallery.php(14): CodeIgniter\BaseModel->findAll()
+#7 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(933): App\Controllers\Api\Gallery->index()
+#8 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#9 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#10 /www/wwwroot/admin.jakloth.local/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 /www/wwwroot/admin.jakloth.local/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /www/wwwroot/admin.jakloth.local/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php:246
+Stack trace:
+#0 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 /www/wwwroot/admin.jakloth.local/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#3 /www/wwwroot/admin.jakloth.local/system/Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 /www/wwwroot/admin.jakloth.local/system/BaseModel.php(677): CodeIgniter\Model->doFindAll()
+#5 /www/wwwroot/admin.jakloth.local/app/Controllers/Api/Gallery.php(14): CodeIgniter\BaseModel->findAll()
+#6 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(933): App\Controllers\Api\Gallery->index()
+#7 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#8 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#9 /www/wwwroot/admin.jakloth.local/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 /www/wwwroot/admin.jakloth.local/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 /www/wwwroot/admin.jakloth.local/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2025-10-29 16:05:37 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: NO)
+[Method: GET, Route: api/gallery]
+in SYSTEMPATH/Database/BaseConnection.php on line 465.
+ 1 SYSTEMPATH/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH/Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH/BaseModel.php(677): CodeIgniter\Model->doFindAll()
+ 5 APPPATH/Controllers/Api/Gallery.php(14): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Api\Gallery->index()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2025-10-29 16:05:37 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 /www/wwwroot/admin.jakloth.local/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /www/wwwroot/admin.jakloth.local/system/Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 /www/wwwroot/admin.jakloth.local/system/BaseModel.php(677): CodeIgniter\Model->doFindAll()
+#6 /www/wwwroot/admin.jakloth.local/app/Controllers/Api/MarqueeFooter.php(14): CodeIgniter\BaseModel->findAll()
+#7 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(933): App\Controllers\Api\MarqueeFooter->index()
+#8 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#9 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#10 /www/wwwroot/admin.jakloth.local/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 /www/wwwroot/admin.jakloth.local/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /www/wwwroot/admin.jakloth.local/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php:246
+Stack trace:
+#0 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 /www/wwwroot/admin.jakloth.local/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#3 /www/wwwroot/admin.jakloth.local/system/Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 /www/wwwroot/admin.jakloth.local/system/BaseModel.php(677): CodeIgniter\Model->doFindAll()
+#5 /www/wwwroot/admin.jakloth.local/app/Controllers/Api/MarqueeFooter.php(14): CodeIgniter\BaseModel->findAll()
+#6 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(933): App\Controllers\Api\MarqueeFooter->index()
+#7 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#8 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#9 /www/wwwroot/admin.jakloth.local/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 /www/wwwroot/admin.jakloth.local/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 /www/wwwroot/admin.jakloth.local/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2025-10-29 16:05:37 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: NO)
+[Method: GET, Route: api/marquee-footer]
+in SYSTEMPATH/Database/BaseConnection.php on line 465.
+ 1 SYSTEMPATH/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH/Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH/BaseModel.php(677): CodeIgniter\Model->doFindAll()
+ 5 APPPATH/Controllers/Api/MarqueeFooter.php(14): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Api\MarqueeFooter->index()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2025-10-29 16:05:37 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 /www/wwwroot/admin.jakloth.local/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /www/wwwroot/admin.jakloth.local/system/Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 /www/wwwroot/admin.jakloth.local/system/BaseModel.php(677): CodeIgniter\Model->doFindAll()
+#6 /www/wwwroot/admin.jakloth.local/app/Controllers/Api/Testimonial.php(14): CodeIgniter\BaseModel->findAll()
+#7 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(933): App\Controllers\Api\Testimonial->index()
+#8 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#9 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#10 /www/wwwroot/admin.jakloth.local/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 /www/wwwroot/admin.jakloth.local/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /www/wwwroot/admin.jakloth.local/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php:246
+Stack trace:
+#0 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 /www/wwwroot/admin.jakloth.local/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#3 /www/wwwroot/admin.jakloth.local/system/Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 /www/wwwroot/admin.jakloth.local/system/BaseModel.php(677): CodeIgniter\Model->doFindAll()
+#5 /www/wwwroot/admin.jakloth.local/app/Controllers/Api/Testimonial.php(14): CodeIgniter\BaseModel->findAll()
+#6 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(933): App\Controllers\Api\Testimonial->index()
+#7 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#8 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#9 /www/wwwroot/admin.jakloth.local/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 /www/wwwroot/admin.jakloth.local/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 /www/wwwroot/admin.jakloth.local/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2025-10-29 16:05:37 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: NO)
+[Method: GET, Route: api/testimonial]
+in SYSTEMPATH/Database/BaseConnection.php on line 465.
+ 1 SYSTEMPATH/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH/Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH/BaseModel.php(677): CodeIgniter\Model->doFindAll()
+ 5 APPPATH/Controllers/Api/Testimonial.php(14): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Api\Testimonial->index()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2025-10-29 16:05:37 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 /www/wwwroot/admin.jakloth.local/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /www/wwwroot/admin.jakloth.local/system/Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 /www/wwwroot/admin.jakloth.local/system/BaseModel.php(715): CodeIgniter\Model->doFirst()
+#6 /www/wwwroot/admin.jakloth.local/app/Controllers/Api/StayTuned.php(14): CodeIgniter\BaseModel->first()
+#7 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(933): App\Controllers\Api\StayTuned->index()
+#8 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#9 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#10 /www/wwwroot/admin.jakloth.local/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 /www/wwwroot/admin.jakloth.local/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /www/wwwroot/admin.jakloth.local/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php:246
+Stack trace:
+#0 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 /www/wwwroot/admin.jakloth.local/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#3 /www/wwwroot/admin.jakloth.local/system/Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#4 /www/wwwroot/admin.jakloth.local/system/BaseModel.php(715): CodeIgniter\Model->doFirst()
+#5 /www/wwwroot/admin.jakloth.local/app/Controllers/Api/StayTuned.php(14): CodeIgniter\BaseModel->first()
+#6 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(933): App\Controllers\Api\StayTuned->index()
+#7 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#8 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#9 /www/wwwroot/admin.jakloth.local/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 /www/wwwroot/admin.jakloth.local/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 /www/wwwroot/admin.jakloth.local/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2025-10-29 16:05:37 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: NO)
+[Method: GET, Route: api/staytuned]
+in SYSTEMPATH/Database/BaseConnection.php on line 465.
+ 1 SYSTEMPATH/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH/Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH/BaseModel.php(715): CodeIgniter\Model->doFirst()
+ 5 APPPATH/Controllers/Api/StayTuned.php(14): CodeIgniter\BaseModel->first()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Api\StayTuned->index()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2025-10-29 16:05:37 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 /www/wwwroot/admin.jakloth.local/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /www/wwwroot/admin.jakloth.local/system/Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 /www/wwwroot/admin.jakloth.local/system/BaseModel.php(677): CodeIgniter\Model->doFindAll()
+#6 /www/wwwroot/admin.jakloth.local/app/Controllers/Api/News.php(14): CodeIgniter\BaseModel->findAll()
+#7 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(933): App\Controllers\Api\News->index()
+#8 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#9 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#10 /www/wwwroot/admin.jakloth.local/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 /www/wwwroot/admin.jakloth.local/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /www/wwwroot/admin.jakloth.local/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php:246
+Stack trace:
+#0 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 /www/wwwroot/admin.jakloth.local/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#3 /www/wwwroot/admin.jakloth.local/system/Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 /www/wwwroot/admin.jakloth.local/system/BaseModel.php(677): CodeIgniter\Model->doFindAll()
+#5 /www/wwwroot/admin.jakloth.local/app/Controllers/Api/News.php(14): CodeIgniter\BaseModel->findAll()
+#6 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(933): App\Controllers\Api\News->index()
+#7 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#8 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#9 /www/wwwroot/admin.jakloth.local/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 /www/wwwroot/admin.jakloth.local/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 /www/wwwroot/admin.jakloth.local/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#12 {main}
+CRITICAL - 2025-10-29 16:05:37 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: NO)
+[Method: GET, Route: api/news]
+in SYSTEMPATH/Database/BaseConnection.php on line 465.
+ 1 SYSTEMPATH/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH/Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH/BaseModel.php(677): CodeIgniter\Model->doFindAll()
+ 5 APPPATH/Controllers/Api/News.php(14): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Api\News->index()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ERROR - 2025-10-29 16:05:37 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 /www/wwwroot/admin.jakloth.local/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 /www/wwwroot/admin.jakloth.local/system/Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 /www/wwwroot/admin.jakloth.local/system/BaseModel.php(677): CodeIgniter\Model->doFindAll()
+#6 /www/wwwroot/admin.jakloth.local/app/Models/FaqModel.php(16): CodeIgniter\BaseModel->findAll()
+#7 /www/wwwroot/admin.jakloth.local/app/Controllers/Api/Faq.php(14): App\Models\FaqModel->getFaqsWithAnswers()
+#8 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(933): App\Controllers\Api\Faq->index()
+#9 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#10 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#11 /www/wwwroot/admin.jakloth.local/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 /www/wwwroot/admin.jakloth.local/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#13 /www/wwwroot/admin.jakloth.local/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in /www/wwwroot/admin.jakloth.local/system/Database/MySQLi/Connection.php:246
+Stack trace:
+#0 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /www/wwwroot/admin.jakloth.local/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 /www/wwwroot/admin.jakloth.local/system/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#3 /www/wwwroot/admin.jakloth.local/system/Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 /www/wwwroot/admin.jakloth.local/system/BaseModel.php(677): CodeIgniter\Model->doFindAll()
+#5 /www/wwwroot/admin.jakloth.local/app/Models/FaqModel.php(16): CodeIgniter\BaseModel->findAll()
+#6 /www/wwwroot/admin.jakloth.local/app/Controllers/Api/Faq.php(14): App\Models\FaqModel->getFaqsWithAnswers()
+#7 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(933): App\Controllers\Api\Faq->index()
+#8 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#9 /www/wwwroot/admin.jakloth.local/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#10 /www/wwwroot/admin.jakloth.local/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 /www/wwwroot/admin.jakloth.local/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /www/wwwroot/admin.jakloth.local/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 {main}
+CRITICAL - 2025-10-29 16:05:37 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: NO)
+[Method: GET, Route: api/faq]
+in SYSTEMPATH/Database/BaseConnection.php on line 465.
+ 1 SYSTEMPATH/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH/Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH/BaseModel.php(677): CodeIgniter\Model->doFindAll()
+ 5 APPPATH/Models/FaqModel.php(16): CodeIgniter\BaseModel->findAll()
+ 6 APPPATH/Controllers/Api/Faq.php(14): App\Models\FaqModel->getFaqsWithAnswers()
+ 7 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Api\Faq->index()
+ 8 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+10 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+12 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+DEBUG - 2025-10-29 16:25:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 19:21:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
